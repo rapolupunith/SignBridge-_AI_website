@@ -1015,13 +1015,15 @@ const LandingPage = () => {
             <h2>Everything you need to communicate</h2>
           </div>
           <div className="grid">
-            <FeatureCard
-              icon={Camera}
-              title="Live Translation"
-              description="Point your camera and get instant text-to-speech translation of your signs."
-              color="#6366F1"
-              bgColor="#EEF2FF"
-            />
+            <Link to="/demo" style={{ textDecoration: 'none', color: 'inherit' }}>
+              <FeatureCard
+                icon={Camera}
+                title="Live Translation"
+                description="Point your camera and get instant text-to-speech translation of your signs."
+                color="#6366F1"
+                bgColor="#EEF2FF"
+              />
+            </Link>
             <Link to="/learn" style={{ textDecoration: 'none', color: 'inherit' }}>
               <FeatureCard
                 icon={GraduationCap}
