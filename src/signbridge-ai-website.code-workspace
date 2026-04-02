@@ -5,6 +5,9 @@
 		},
 		{
 			"path": "../../../Downloads/XAMPP/xamppfiles/htdocs/signbridge backend"
+		},
+		{
+			"path": "../../../Documents/signbridge backend"
 		}
 	],
 	"settings": {}
